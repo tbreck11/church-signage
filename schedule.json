@@ -58,35 +58,7 @@
       "enabled": true
     },
     {
-      "image": "kids-christmas-play.png",
-      "duration": 12,
-      "days": [
-        "sun",
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri",
-        "sat"
-      ],
-      "enabled": true
-    },
-    {
-      "image": "winterwonderland.png",
-      "duration": 12,
-      "days": [
-        "sun",
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri",
-        "sat"
-      ],
-      "enabled": true
-    },
-    {
-      "image": "thanksgiving-bg.png",
+      "image": "view-kids-winter-3840x2160.png",
       "duration": 12,
       "days": [
         "sun",
