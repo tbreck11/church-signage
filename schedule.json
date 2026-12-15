@@ -44,7 +44,7 @@
       "enabled": true
     },
     {
-      "image": "memory-verse-fall-2026.png",
+      "image": "3-merry-christmas-view-kids.png",
       "duration": 12,
       "days": [
         "sun",
@@ -58,7 +58,35 @@
       "enabled": true
     },
     {
-      "image": "view-kids-winter-3840x2160.png",
+      "image": "4-candlelight-preschool-singing.png",
+      "duration": 12,
+      "days": [
+        "sun",
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ],
+      "enabled": true
+    },
+    {
+      "image": "2-midview-starts-back.png",
+      "duration": 12,
+      "days": [
+        "sun",
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ],
+      "enabled": true
+    },
+    {
+      "image": "1-daddy-daughter-dance.png",
       "duration": 12,
       "days": [
         "sun",
