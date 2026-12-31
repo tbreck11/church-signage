@@ -44,34 +44,6 @@
       "enabled": true
     },
     {
-      "image": "3-merry-christmas-view-kids.png",
-      "duration": 12,
-      "days": [
-        "sun",
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri",
-        "sat"
-      ],
-      "enabled": true
-    },
-    {
-      "image": "4-candlelight-preschool-singing.png",
-      "duration": 12,
-      "days": [
-        "sun",
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri",
-        "sat"
-      ],
-      "enabled": true
-    },
-    {
       "image": "2-midview-starts-back.png",
       "duration": 12,
       "days": [
@@ -87,6 +59,48 @@
     },
     {
       "image": "1-daddy-daughter-dance.png",
+      "duration": 12,
+      "days": [
+        "sun",
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ],
+      "enabled": true
+    },
+    {
+      "image": "january-curriculum.png",
+      "duration": 12,
+      "days": [
+        "sun",
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ],
+      "enabled": true
+    },
+    {
+      "image": "viewkidsnextsteps.png",
+      "duration": 12,
+      "days": [
+        "sun",
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ],
+      "enabled": true
+    },
+    {
+      "image": "view-kids-winter-background.png",
       "duration": 12,
       "days": [
         "sun",
